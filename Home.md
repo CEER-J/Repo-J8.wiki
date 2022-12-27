@@ -3,4 +3,6 @@ Welcome to the Repo-J8 wiki!
 
 |SL|NAME|BRANCH|HOBBIES|RESIDENCE|PHOTO|
 |--|----|------|-------|---------|-----|
-|1 |Kaveri K Saidapur|Electrical and Electonic|Reading, Drawing |Gokak|![IMG_20221227_185919](https://user-images.githubusercontent.com/120239786/209673984-de1bbe54-e251-4027-a135-ee889dfe3365.jpg)
+|1 |Kaveri K Saidapur|Electrical and Electonic|Reading, Drawing |Gokak|
+![IMG_20221227_191139](https://user-images.githubusercontent.com/120239786/209675383-0f6c3451-6cfa-45ec-840a-b76878a071e7.jpg)
+
