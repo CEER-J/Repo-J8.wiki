@@ -4,4 +4,4 @@ Welcome to the Repo-J8 wiki!
 |SL|NAME|BRANCH|HOBBIES|RESIDENCE|PHOTO|
 |--|----|------|-------|---------|-----|
 |1 |Kaveri K Saidapur|Electrical and Electonic|Reading, Drawing |Gokak|
-
+|2.|Amogh A Kulkarni|CS IN AI               |Gaming, swimming |Belgaum|
