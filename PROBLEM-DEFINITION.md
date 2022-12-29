@@ -1,4 +1,4 @@
-# 2.Problem Definition
+# 2.1Problem Definition
 ## Need statement
 Automatic cutting machine for municipal waste management 
 ### Identifying Objectives, functions and constraints
@@ -14,3 +14,10 @@ Automatic cutting machine for municipal waste management
 |08|Is it capable of removing liquid waste| After compression it releases all liquid waste|-|yes|-|
 |09|Can the machine carried to different places easily| It can be transported to different places, because of its less weight| yes|-|-|
 |10|How many people are required to operate the machine | A single operator can do the process| yes|-|-|
+# 2.2 Basic survey requirements
+|sl .no| Observations from survey| Requirements|
+|-------|------------------------|--------------|
+|01.| machine | automatic|
+|02.| cost | within the budget(3500)|
+|03.| weight| light weight|
+|04.| material| strong enough to cut the waste(stainless steel)|
