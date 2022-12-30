@@ -1,2 +1,2 @@
 # FLOW CHART
-![](https://github.com/CEER-J/Repo-J8/blob/main/FC.JPG)
+![FC](https://user-images.githubusercontent.com/120326427/210097685-61a5f3b8-0c1b-4830-ae8f-032ab0124e67.JPG)
