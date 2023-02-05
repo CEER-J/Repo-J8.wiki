@@ -2,4 +2,4 @@ Welcome To Group J8 Repository
 
 #AUTOMATIC CUTTING MACHINE FOR MUNCIPAL CORPORATION
 
-MENTOR :~ Sadiq Pachapuri
+MENTOR :~ Professor M.Sadiq Pachapuri
