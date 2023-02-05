@@ -1,1 +1,5 @@
-Welcome to the Repo-J8 wiki!
+Welcome To Group J8 Repository
+
+#AUTOMATIC CUTTING MACHINE FOR MUNCIPAL CORPORATION
+
+MENTOR :~ Sadiq Pachapuri
